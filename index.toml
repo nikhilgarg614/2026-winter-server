@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "59fac6636ea2420848f0fb884ce1978468cc8f28ffb2af1dde9f726d621bf116"
+hash = "c294f2d1c16b3a417898276f83d9e7479f22abaa4f93320df650d3cb2edd2183"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -224,8 +224,8 @@ hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
 metafile = true
 
 [[files]]
-file = "mods/call-your-horse.pw.toml"
-hash = "2c0bdde40ca612825bca9f279c9c59bfaa4212c4022516654b4894e10ee55ad1"
+file = "mods/butterbee.pw.toml"
+hash = "87c03fe9f86bb96dc012c4a9494c0f20e2c532d19e6b9dc00b655c64e31a89a8"
 metafile = true
 
 [[files]]
@@ -373,6 +373,11 @@ hash = "f7480a83428bea35f05bc13c6f94ac8fb73d59e9c4cc9d59213bec2dceaf3a7a"
 metafile = true
 
 [[files]]
+file = "mods/female-gender.pw.toml"
+hash = "c5911f5b2a06ef9e3ad2c832031c004326e87ee88a5bbf1fcb2f59feb5555c50"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
@@ -418,6 +423,11 @@ hash = "10799e17d0f37534dc43fa254cbc252516c7743fe93b642c1bea470211dda56b"
 metafile = true
 
 [[files]]
+file = "mods/horseman.pw.toml"
+hash = "29e4e543b9ab4b644c0004091387ec4c2ce79ed09fb88185f84cbcb1f4828b95"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
 metafile = true
@@ -458,8 +468,23 @@ hash = "1d6675227a0fe2eafef45a8efa76607b71db589f662001ad8c3d43e727be213a"
 metafile = true
 
 [[files]]
+file = "mods/lambdabettergrass.pw.toml"
+hash = "a6325c6886d960f20628aee945b6d22c75064e2d9a5aa1aff5067aa3fa9341f1"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "12efe9ec8ecd0601fa9cf75c05a990e66f670018f4bb01c13d85495ade2d179e"
+metafile = true
+
+[[files]]
+file = "mods/leaf-me-alone.pw.toml"
+hash = "93d7e285effc0163ef901fb27bf82027b0d907a501be88f4bca87ffed3ced6b7"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "d602881689b33483813171ceff3fd8b8c9eb23f5068dd9781a22fd394ca15f4b"
 metafile = true
 
 [[files]]
@@ -530,6 +555,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "f7bb0f9e91a7bfdf569e58cf21a97768faa31132651f0376550e35be9867f718"
 metafile = true
 
 [[files]]
@@ -626,10 +656,6 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "ede307e1149c9416a4185c79e79a6686e3583294144bdc8c6d90cb445ed07f93"
 metafile = true
-
-[[files]]
-file = "resourcepacks/1.3.5-backpacks_rscp-26.4.zip"
-hash = "b7dfe2975c7a6fb8ee77dc2a543db47dda982481b72c1916a8c9f8d0add254a9"
 
 [[files]]
 file = "resourcepacks/BlueHearts.zip"
