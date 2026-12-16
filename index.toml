@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "ce2991182b894877845a583bb25e359c8aece63992e8334527c718b86f3a9c61"
+hash = "6d3ada824e951c37129e5ab3116c3770b3e705cff746791f89bfdfc3ad87ec25"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -783,12 +783,32 @@ hash = "ede307e1149c9416a4185c79e79a6686e3583294144bdc8c6d90cb445ed07f93"
 metafile = true
 
 [[files]]
+file = "resourcepacks/Better-Leaves-9.6.zip"
+hash = "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90"
+
+[[files]]
 file = "resourcepacks/BlueHearts.zip"
 hash = "6dd71a433fed8454be7be36e1e7ffb86fad8d21b86c176032104ea91d89a1be4"
 
 [[files]]
 file = "resourcepacks/CropAndKettle-v1.4.1-Resource-Pack.zip"
 hash = "703b55bd9a3425262ec040a69b1993cc9a762d523304fabfdc5f3836c8c6a7aa"
+
+[[files]]
+file = "resourcepacks/Default-Dark-Mode-26.4-2026.12.0.zip"
+hash = "b6512eacc8b3196d77a4ca4d27e8ce4479bdd12b5797f50582346b8565fe0971"
+
+[[files]]
+file = "resourcepacks/FA+Emissive-v1.7.zip"
+hash = "fb1c800b4e2ca71906b5a61f16ef7cae4cb81298148c78a3a9195e992a8cb5dd"
+
+[[files]]
+file = "resourcepacks/Fancy Crops v1.4.zip"
+hash = "ea303281317c7925fcd25b4ef4f4d2d0feda93f6671cb2ee5ad468af17e0ee65"
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip"
+hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 
 [[files]]
 file = "resourcepacks/GeneralResourcePack.zip"
@@ -803,8 +823,28 @@ file = "resourcepacks/Less Snow.zip"
 hash = "3fcb8cf91665a585800470da46469814f706b4cca2370f95d876684f264e1ac4"
 
 [[files]]
+file = "resourcepacks/Os' Colorful Grasses (Mix).zip"
+hash = "42825893b30f42d716a28bcacc7e007afbbab821d06334ad0f010dcbe616ba04"
+
+[[files]]
+file = "resourcepacks/Os' Colorful Grasses (Short).zip"
+hash = "c609f49a32ae332805f029bd8ca67592cf390a5cf9fb2e2ed0fb0b527e832d99"
+
+[[files]]
+file = "resourcepacks/PeaceandQuietandSmallQoL.zip"
+hash = "7eab2beeb78e1ad322c425726b119c62495503c41d43d55ffced3dabe23b3717"
+
+[[files]]
 file = "resourcepacks/PumpkinPieHungerBar.zip"
 hash = "5bf425410da4b2939b93f295431fc0e1c1e35ac069d33d57bccbb06c7cebb8ab"
+
+[[files]]
+file = "resourcepacks/Recolourful Containers 3.1.4 (1.19.4+)(1).zip"
+hash = "2a9a32f68bdaf825374f58e8b7cdc6bb1c7e378540ef558c7c5ccbcd0d4811d1"
+
+[[files]]
+file = "resourcepacks/Simple Grass Flowers v2.0.0.zip"
+hash = "26c23daae1ec0c4e71fdc9bee449d3e088137088d21543804228863d0fa7b2c2"
 
 [[files]]
 file = "resourcepacks/Snowy Mountain Panorama.zip"
@@ -815,8 +855,24 @@ file = "resourcepacks/SweetBerryHungerBar.zip"
 hash = "beaec2d0a28ae754ebb3d9ea0bf7e8af019555f84c8e693d5c201e2c0b565b62"
 
 [[files]]
+file = "resourcepacks/Theone's Eating Animation Pack v1.0(2).zip"
+hash = "c07ead37623fba3735dfad206bfe522f61657098a7c4402269baa02127275f65"
+
+[[files]]
+file = "resourcepacks/Tixul's Oxidizing Copper Tools.zip"
+hash = "8e1f93a9070c4333ff4295b508e6d01b21f89c7c7754b34a8e218a336804ca62"
+
+[[files]]
 file = "resourcepacks/mc_paint_v1.11.0_resource_pack.zip"
 hash = "782208d74e6ef28f38156884d6bebd05e98a9566f2bc0e54e7c2fab2cc3102dd"
+
+[[files]]
+file = "resourcepacks/§3Fresh §bFlower Pots Rotated.zip"
+hash = "b0dbe68866edd816239aea41fa4489ee733ad3e92b3eba06f95bc6b8c0ddd20a"
+
+[[files]]
+file = "resourcepacks/§3Fresh §bFlower Pots(2).zip"
+hash = "ec3a1bafdeb0e1ee680cc278ef488b667358f32b88600d2fa59fb256c36394c5"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip"

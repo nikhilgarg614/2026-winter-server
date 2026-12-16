@@ -14,6 +14,20 @@
 ### Removed
 - 
 
+## [0.3.3]
+
+### Added
+- Added a large suite of resource packs, including minimal armor.
+
+### Changed
+- 
+
+### Fixed
+- 
+
+### Removed
+- 
+
 ## [0.3.2]
 
 ### Added
