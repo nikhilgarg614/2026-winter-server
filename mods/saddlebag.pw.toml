@@ -1,0 +1,13 @@
+name = "Saddlebag – Wolf Bag, Pet Backpack & Companion Utility"
+filename = "wolfSaddle-bag-26.4-Fabric-1.27.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ATOntavw/versions/WNcMPy0j/wolfSaddle-bag-26.4-Fabric-1.27.jar"
+hash-format = "sha512"
+hash = "ebfbc648426bb053268fad1569d052d173c7e0eea0425b7e635a3fe4509853c5ba6a8bb04fecfbd18e1db81eb083590e0be39cd0ccc9dfa49a56923c7d20a35a"
+
+[update]
+[update.modrinth]
+mod-id = "ATOntavw"
+version = "WNcMPy0j"

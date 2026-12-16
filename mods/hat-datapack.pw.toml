@@ -1,0 +1,13 @@
+name = "/hat"
+filename = "hat-datapack-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nX0csRX4/versions/o71HAMVu/hat-datapack-1.0.jar"
+hash-format = "sha512"
+hash = "9ecdf28f0acbad3411a0ee0b882d3382fcbe8e6816abce61afd86f5ab85acff56f507d23adf3b0000d336cf34490ef4a84c1ceafeb0aed5b1cf5153c0e3ba8e6"
+
+[update]
+[update.modrinth]
+mod-id = "nX0csRX4"
+version = "o71HAMVu"

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "c294f2d1c16b3a417898276f83d9e7479f22abaa4f93320df650d3cb2edd2183"
+hash = "7ae21e2f05145d462833aae063de9d6ee329fa3f65feec2f99454a4946d42c99"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -224,6 +224,11 @@ hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
 metafile = true
 
 [[files]]
+file = "mods/bettersearch.pw.toml"
+hash = "b093f6b2584ac0e7074e88a68f4853ae1639d48a444ceab0ca5ce8b4634305a4"
+metafile = true
+
+[[files]]
 file = "mods/butterbee.pw.toml"
 hash = "87c03fe9f86bb96dc012c4a9494c0f20e2c532d19e6b9dc00b655c64e31a89a8"
 metafile = true
@@ -314,6 +319,31 @@ hash = "4ac1e79ac33ca341c3247c73f2276bb2b1d0c829a037924345548dbbfcad53f8"
 metafile = true
 
 [[files]]
+file = "mods/dense-flowers.pw.toml"
+hash = "96a3bbd6047a0972f56792e2b1474d921d0ab28a382968eac2b92097b2fbfd87"
+metafile = true
+
+[[files]]
+file = "mods/detail-armor-bar-reconstructed.pw.toml"
+hash = "929524269c74018d00d7adc3eda0e07f32d1b3e677a2a55fbbfaf10e05741bac"
+metafile = true
+
+[[files]]
+file = "mods/diagonal-fences.pw.toml"
+hash = "5c4be6b0c96e4e844de07ae2063c7ce3e1a83e597fbba8b5d5fa336293d63a92"
+metafile = true
+
+[[files]]
+file = "mods/diagonal-walls.pw.toml"
+hash = "0b6f1ca503e954d038f968952bcbd5a93b82289382d05f2e702f33ec3cd20098"
+metafile = true
+
+[[files]]
+file = "mods/diagonal-windows.pw.toml"
+hash = "1ea27f1105a82909bd315f1359587815b39641d9c2188bc09651bd5d33be826b"
+metafile = true
+
+[[files]]
 file = "mods/dismount-entity.pw.toml"
 hash = "f76a11f29a755977cdd1d9d1e0d42f6a75b829acf234d8bc02be6bedbe0aaed6"
 metafile = true
@@ -326,6 +356,21 @@ metafile = true
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "8d60af0abac9e71ecfa0867b28cfd3692af49991258792e9ea343ac8c792f9da"
+metafile = true
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "a0f64c966db6ff36192abff228afac7e731c5b33f0756f4bbff0d5adc699d602"
+metafile = true
+
+[[files]]
+file = "mods/ebe-reloaded.pw.toml"
+hash = "487ecdbad69310d1ea947d2180fdfffcc0c4b00e16f1484c2bbbfef0e1d525d7"
+metafile = true
+
+[[files]]
+file = "mods/eclipseui.pw.toml"
+hash = "57565bb683b90bea5130f94095744dcdc21be01d7cb78888529435dd6496dce6"
 metafile = true
 
 [[files]]
@@ -423,6 +468,11 @@ hash = "10799e17d0f37534dc43fa254cbc252516c7743fe93b642c1bea470211dda56b"
 metafile = true
 
 [[files]]
+file = "mods/hat-datapack.pw.toml"
+hash = "7b98cb24c9783b5664772b261da2e74d78f51d4079a54f142d155de7c4e21489"
+metafile = true
+
+[[files]]
 file = "mods/horseman.pw.toml"
 hash = "29e4e543b9ab4b644c0004091387ec4c2ce79ed09fb88185f84cbcb1f4828b95"
 metafile = true
@@ -498,6 +548,11 @@ hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
 metafile = true
 
 [[files]]
+file = "mods/locator-heads.pw.toml"
+hash = "3bb05d48a528a42b559644d68363a8f691324f277d64a5670180adfc6625d463"
+metafile = true
+
+[[files]]
 file = "mods/main-menu-credits.pw.toml"
 hash = "15f3c33b7285118a6e49b1e000794ce45a758f8bd96fee0197cf7ebe2edfb4d4"
 metafile = true
@@ -505,6 +560,11 @@ metafile = true
 [[files]]
 file = "mods/make_bubbles_pop.pw.toml"
 hash = "27a73cb0e1d99e2a8817c3666a5967735106b687d7628466165b7659b44317a7"
+metafile = true
+
+[[files]]
+file = "mods/matlib.pw.toml"
+hash = "1dec1493c0eedb5bc1c46d82c0d5698684c75771108a0cb346cb86d790ba1bf0"
 metafile = true
 
 [[files]]
@@ -548,6 +608,11 @@ hash = "aebc9eb4e55e807d1ad0de24a9b164229e984eda0d7593c179b76f0a1344163d"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "2b07e703def02d55b9f69817114db2d0437117f0f70a88d14bba979735f4b616"
+metafile = true
+
+[[files]]
 file = "mods/peek.pw.toml"
 hash = "92521c370e47a2d8730f97a0ba82b69f66d700d653595d1e338d40a0a74cb385"
 metafile = true
@@ -580,6 +645,11 @@ metafile = true
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "cef4ed1b4759856dfda12309cc6246798613c304b569dd6d1271ae5ed84ab372"
+metafile = true
+
+[[files]]
+file = "mods/saddlebag.pw.toml"
+hash = "ac971e4f0a683ba8858909c56256680a36c740cd892fff80db9eeb8ed3be3abf"
 metafile = true
 
 [[files]]
@@ -643,8 +713,23 @@ hash = "42502ae44e053c3af516d88f6494c87d643e8594dbe588b1d0ed6cc5f91d9569"
 metafile = true
 
 [[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "cceb75638316edd0d308e068ca3ceea0a93aae53b1920d5778480203084a00b2"
+metafile = true
+
+[[files]]
+file = "mods/vibrant-parrots.pw.toml"
+hash = "eb2fae89b64d75db2fba821784e2465ccad374ec6ccff55974f1c7a38129c36b"
+metafile = true
+
+[[files]]
 file = "mods/voice-chat-interaction.pw.toml"
 hash = "2c5de806ce6c288d27b86aea5ee2136e34a5f06997b45b7a46f02ad1964a7319"
+metafile = true
+
+[[files]]
+file = "mods/world-border.pw.toml"
+hash = "97251bb72ab89ac4d7a67413fc7d456187f092e3b174815ac182c6f8a67d9c6d"
 metafile = true
 
 [[files]]

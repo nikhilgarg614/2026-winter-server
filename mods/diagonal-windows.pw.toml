@@ -1,0 +1,13 @@
+name = "Diagonal Windows"
+filename = "diagonalwindows-v26.4.0-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oOi0CKes/versions/bG6vMjoB/diagonalwindows-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "7d99cc23efb150ce9f891f12310f2cdd9806487141e0c366915c2115d5df6d23570e698ba543224bb3318260c73512f6efe0c82b03f4882db00896d5c1673932"
+
+[update]
+[update.modrinth]
+mod-id = "oOi0CKes"
+version = "bG6vMjoB"

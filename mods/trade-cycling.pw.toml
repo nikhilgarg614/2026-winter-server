@@ -1,0 +1,13 @@
+name = "Trade Cycling"
+filename = "trade-cycling-fabric-1.0.23+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qpPoAL6m/versions/H1ITEXvW/trade-cycling-fabric-1.0.23%2B26.4.jar"
+hash-format = "sha512"
+hash = "ea5ed505ae7cf878ace6a0b3a0cda6d9b6716ec4b090358d38a807432e09fdd3b1cf4685ba67ed09b4d442427f2dd15e78edf317804fdac54f08129be63107d9"
+
+[update]
+[update.modrinth]
+mod-id = "qpPoAL6m"
+version = "H1ITEXvW"

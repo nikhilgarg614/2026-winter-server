@@ -1,0 +1,13 @@
+name = "Vibrant Parrots"
+filename = "vibrantparrots-v26.4.0-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v7w63Mwj/versions/lW2vTktI/vibrantparrots-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "34b33233215c8cc74d108635c2968174bafe457b08970cf7cecf9cb71b3fe57b9e63564b55aa54bb142758ff6c6a731f8fbaf6a7edb9e73b5a0524342b4442fb"
+
+[update]
+[update.modrinth]
+mod-id = "v7w63Mwj"
+version = "lW2vTktI"

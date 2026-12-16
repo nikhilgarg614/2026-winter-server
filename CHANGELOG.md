@@ -14,7 +14,37 @@
 ### Removed
 - 
 
-## [Unreleased]
+## [0.3.1]
+
+### Added
+- "Diagonal Fences" successfully added! (diagonalfences-v26.4.0-mc26.4.x+fabric.jar)
+- "Diagonal Windows" successfully added! (diagonalwindows-v26.4.0-mc26.4.x+fabric.jar)
+- "Diagonal Walls" successfully added! (diagonalwalls-v26.4.0-mc26.4.x+fabric.jar)
+- "Vibrant Parrots" successfully added! (vibrantparrots-v26.4.0-mc26.4.x+fabric.jar)
+- "Detail Armor Bar Reconstructed" successfully added! (DetailArmorBarReconstructed-5.3.3-beta.1-26.4-rc-1-fabric.jar)
+- Dependency "EclipseUI" successfully added! (EclipseUI-fabric-1.0.5-fabric-26.4-rc-1.jar)
+- "Trade Cycling" successfully added! (trade-cycling-fabric-1.0.23+26.4.jar)
+- "Easy Anvils" successfully added! (easyanvils-v26.4.0-mc26.4.x+fabric.jar)
+- "Particle Rain" successfully added! (particlerain-4.0.5+26.4-fabric.jar)
+- "Locator Heads" successfully added! (locator-heads-2.6.0.jar)
+- "/hat" successfully added! (hat-datapack-1.0.jar)
+- "World Border" successfully added! (worldborder-26.4.0-6.0.jar)
+- "Enhanced Block Entities Reloaded" successfully added! (enhancedblockentities-0.13.3+26.4-fabric.jar)
+- Dependency "MatLib" successfully added! (matlib-1.0.2.1+26.4-fabric.jar)
+- "Better Search" successfully added! (bettersearch-fabric-26.4-1.6.4.jar)
+- "Dense Flowers" successfully added! (dense-flowers-0.3.1+mc26.2.jar)
+- "Saddlebag – Wolf Bag, Pet Backpack & Companion Utility" successfully added! (wolfSaddle-bag-26.4-Fabric-1.27.jar)
+
+### Changed
+- 
+
+### Fixed
+- 
+
+### Removed
+- 
+
+## [0.3.0]
 
 ### Added
 - Butterbee mod to packwiz (client and server)

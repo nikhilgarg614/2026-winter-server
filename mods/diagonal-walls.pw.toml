@@ -1,0 +1,13 @@
+name = "Diagonal Walls"
+filename = "diagonalwalls-v26.4.0-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FQgc8dib/versions/wuivCqiP/diagonalwalls-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "4e01fc60b9f84e1184e8ae19c8de8304e62a5b65f5f392a204537c378df2f00abc15147230ddcff7bef4f14ee96bee7253064af68ece1abedec16715b4e572b3"
+
+[update]
+[update.modrinth]
+mod-id = "FQgc8dib"
+version = "wuivCqiP"

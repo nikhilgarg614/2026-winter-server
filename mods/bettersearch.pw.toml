@@ -1,0 +1,13 @@
+name = "Better Search"
+filename = "bettersearch-fabric-26.4-1.6.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/URxm65AM/versions/a7c9Zy3M/bettersearch-fabric-26.4-1.6.4.jar"
+hash-format = "sha512"
+hash = "becc2ecef8fd9bf46c30bf34e3da8cb429f641fa1aa734653efff5659850190d9a3126a36734ecf8a1d7c3a0007245ffd17294ff80ae9974a76fbb9825d603c5"
+
+[update]
+[update.modrinth]
+mod-id = "URxm65AM"
+version = "a7c9Zy3M"

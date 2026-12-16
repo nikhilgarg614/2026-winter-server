@@ -1,0 +1,13 @@
+name = "World Border"
+filename = "worldborder-26.4.0-6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nN96GjON/versions/Sqpyfxhu/worldborder-26.4.0-6.0.jar"
+hash-format = "sha512"
+hash = "5a946a2972f50050e2121b1f362488bd8edd410d9836a2c68f0c2d059663d2ec2bd5f60a1cfa8dc10c483ac2df108f1f299cdec5ab76cfd59b2466ead99834d7"
+
+[update]
+[update.modrinth]
+mod-id = "nN96GjON"
+version = "Sqpyfxhu"

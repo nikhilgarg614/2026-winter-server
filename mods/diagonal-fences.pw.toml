@@ -1,0 +1,13 @@
+name = "Diagonal Fences"
+filename = "diagonalfences-v26.4.0-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IKARgflD/versions/wBnY2g79/diagonalfences-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "0c414d1e8f763123ab91fb99ea50d7d0c8473ca2ebb4ba8d43aeeb9f40aa17680741520f37cb98f3dddce2798d3c40cf9b9b5c6cd377f23d94369ff347c57d2a"
+
+[update]
+[update.modrinth]
+mod-id = "IKARgflD"
+version = "wBnY2g79"
