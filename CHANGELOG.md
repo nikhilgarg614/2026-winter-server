@@ -14,6 +14,28 @@
 ### Removed
 - 
 
+## [0.3.2]
+
+### Added
+-  "Tiered Backpacks" successfully added! (tiered_backpacks-fabric-1.0.23+26.4.jar)
+- Dependency "Fzzy Config" successfully added! (fzzy_config-0.7.7+26.4.jar)
+- Datapack "TravelBoxShulkers-v1.0-26.4-edited" basically cheap shulker boxes. May be removed
+- "Easy Magic" successfully added! (easymagic-v26.4.0-mc26.4.x+fabric.jar)
+- "Health Indicator" successfully added! (health-indicator-4.jar)
+- "Here 'n' There" successfully added! (herenthere-fabric-3.104.0+26.3.jar)
+- "Universal Graves" successfully added! (graves-3.14.0+26.4.jar)
+- Dependency "Polymer" successfully added! (polymer-bundled-0.19.0+26.4-rc-1.jar)
+- "Bookshelf Inspector" successfully added! (bookshelfinspector-fabric-2.4+26.4.jar)
+
+### Changed
+- 
+
+### Fixed
+- 
+
+### Removed
+- typewriter day counter datapack
+
 ## [0.3.1]
 
 ### Added

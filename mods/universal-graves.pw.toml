@@ -1,0 +1,13 @@
+name = "Universal Graves"
+filename = "graves-3.14.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yn9u3ypm/versions/swigxPSl/graves-3.14.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "1617adfdf2e411b89b5a98711c355f9da622b2ed193c5d3fd0fe136023fa827ddb0541b090fc487c9239b12ac48fdc8e2035c32832d7829f95e9ba8ff7ed8bca"
+
+[update]
+[update.modrinth]
+mod-id = "yn9u3ypm"
+version = "swigxPSl"

@@ -1,0 +1,13 @@
+name = "Easy Magic"
+filename = "easymagic-v26.4.0-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9hx3AbJM/versions/qhPblKIq/easymagic-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "f5f06462a84863106a6a7caa9f16a13ccafbbbed2886b15213fb15d9807e1e8decb3cf58529f2b3e6db596f5003c1135f47f9c3b15c71048a6313124b57f45ee"
+
+[update]
+[update.modrinth]
+mod-id = "9hx3AbJM"
+version = "qhPblKIq"

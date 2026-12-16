@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "7ae21e2f05145d462833aae063de9d6ee329fa3f65feec2f99454a4946d42c99"
+hash = "ce2991182b894877845a583bb25e359c8aece63992e8334527c718b86f3a9c61"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -229,6 +229,11 @@ hash = "b093f6b2584ac0e7074e88a68f4853ae1639d48a444ceab0ca5ce8b4634305a4"
 metafile = true
 
 [[files]]
+file = "mods/bookshelf-inspector.pw.toml"
+hash = "5504b142b809dee11a0d9476e7edbbd7ca66f186f788787de902c1e32fbed763"
+metafile = true
+
+[[files]]
 file = "mods/butterbee.pw.toml"
 hash = "87c03fe9f86bb96dc012c4a9494c0f20e2c532d19e6b9dc00b655c64e31a89a8"
 metafile = true
@@ -364,6 +369,11 @@ hash = "a0f64c966db6ff36192abff228afac7e731c5b33f0756f4bbff0d5adc699d602"
 metafile = true
 
 [[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "79e130565b45daa582da1ecd72f92cbc8bf80019381fd7439db805a44b4e8e38"
+metafile = true
+
+[[files]]
 file = "mods/ebe-reloaded.pw.toml"
 hash = "487ecdbad69310d1ea947d2180fdfffcc0c4b00e16f1484c2bbbfef0e1d525d7"
 metafile = true
@@ -463,6 +473,11 @@ hash = "0c3640119f2d8637a1746d9d736a8b41531334929c4e7f5e30c35ea514b7d495"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "63e9a871aec39c4be75d00325936d68be93b9feb65466f5592704ea6c9422459"
+metafile = true
+
+[[files]]
 file = "mods/glowing-torchflower.pw.toml"
 hash = "10799e17d0f37534dc43fa254cbc252516c7743fe93b642c1bea470211dda56b"
 metafile = true
@@ -470,6 +485,16 @@ metafile = true
 [[files]]
 file = "mods/hat-datapack.pw.toml"
 hash = "7b98cb24c9783b5664772b261da2e74d78f51d4079a54f142d155de7c4e21489"
+metafile = true
+
+[[files]]
+file = "mods/health-indicator.pw.toml"
+hash = "6810c18b7cf1a8cb61d680592feea59005f8207cf5844d1d70024a7600ff8c92"
+metafile = true
+
+[[files]]
+file = "mods/herenthere.pw.toml"
+hash = "371a6cb2605bd6beb9ad2628f14c934e7bbdf3c7e4a82dae26edc634142db0f7"
 metafile = true
 
 [[files]]
@@ -623,6 +648,11 @@ hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
 metafile = true
 
 [[files]]
+file = "mods/polymer.pw.toml"
+hash = "bf1fafcd2902a4428c3af127939833c9e36705ffff4f3da3e160230b35779680"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "f7bb0f9e91a7bfdf569e58cf21a97768faa31132651f0376550e35be9867f718"
 metafile = true
@@ -703,6 +733,11 @@ hash = "8ea4631a251f87f1592be119333bd787ead34a939bd16427e9d0320b4a56d7a5"
 metafile = true
 
 [[files]]
+file = "mods/tiered-backpacks.pw.toml"
+hash = "834f9d8bc7060dbbe02b997d6b33e69dd05ea0fb31e82ac4838600989904e2f7"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "5afdad36acceb0575ca95afa08aa418027ebca25976b58474b135f7d7feedefe"
 metafile = true
@@ -715,6 +750,11 @@ metafile = true
 [[files]]
 file = "mods/trade-cycling.pw.toml"
 hash = "cceb75638316edd0d308e068ca3ceea0a93aae53b1920d5778480203084a00b2"
+metafile = true
+
+[[files]]
+file = "mods/universal-graves.pw.toml"
+hash = "408322e8000fb7bc5fbbc23e70a43834602f4a94b8aebeb54898438f0c3fa279"
 metafile = true
 
 [[files]]

@@ -1,12 +1,12 @@
 name = "Winter Server 2026"
 author = "Nikhil"
-version = "0.3.1"
+version = "0.3.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d05b1abfc3181cf2a6b7634fe46b9cc859052dc42f53f1052d7921623bd6ffb0"
+hash = "27de59e6e13684c327dcfd690aa8857ff1d45fb633fb526af7dd630b7cd01614"
 
 [versions]
 fabric = "0.20.1"
