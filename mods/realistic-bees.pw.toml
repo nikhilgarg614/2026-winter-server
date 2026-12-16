@@ -1,0 +1,13 @@
+name = "Realistic Bees"
+filename = "realisticbees-26.4.0-5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tG6HkcWx/versions/OyL9gPKR/realisticbees-26.4.0-5.1.jar"
+hash-format = "sha512"
+hash = "0fa4473886e9f1a0cc4fae753d46882c4551691858b27607502a4ba907c9f726eb6bbda9dc5dad1f133c1021d708833ba01b9583d7193d9e3df138ec6892f9a2"
+
+[update]
+[update.modrinth]
+mod-id = "tG6HkcWx"
+version = "OyL9gPKR"

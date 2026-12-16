@@ -1,0 +1,13 @@
+name = "Show All Advancements"
+filename = "show-all-advancements-1.2.1+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P381sJTu/versions/cUmXy7Wp/show-all-advancements-1.2.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "0bc077077926568ab8998e47f95d9a04d751662b51827dfd25982d7f7613dce9321f7b35c51a83fd241b95b46e233f31c21c0c3ddd318283ebdb56bd45e91380"
+
+[update]
+[update.modrinth]
+mod-id = "P381sJTu"
+version = "cUmXy7Wp"

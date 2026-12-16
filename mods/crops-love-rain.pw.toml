@@ -1,0 +1,13 @@
+name = "Crops Love Rain"
+filename = "cropsloverain-3.2.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/cRci7UZp/versions/KpDyn3n3/cropsloverain-3.2.3.jar"
+hash-format = "sha512"
+hash = "66868947c2147fe1aa6716c9915184f93855b2cba925f730e599029eb4dcdac38ecd9dfb20f28cf809f8a92ccb44902380108b67789ec6d318731d48e480fe75"
+
+[update]
+[update.modrinth]
+mod-id = "cRci7UZp"
+version = "KpDyn3n3"

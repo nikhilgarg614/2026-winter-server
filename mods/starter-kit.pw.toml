@@ -1,0 +1,13 @@
+name = "Starter Kit"
+filename = "starterkit-26.4.0-9.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/6L3ydNi8/versions/Kfn0ZlG3/starterkit-26.4.0-9.2.jar"
+hash-format = "sha512"
+hash = "753cb19ef0188dec7dade235192a23887f221e24cf7235f2473d00cf5e9bd27925ceb4e5fae00eea27a204430b81d194cffb2cbb59c13127886f41c285040c0a"
+
+[update]
+[update.modrinth]
+mod-id = "6L3ydNi8"
+version = "Kfn0ZlG3"

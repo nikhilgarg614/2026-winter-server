@@ -1,0 +1,13 @@
+name = "Call Your Horse"
+filename = "call-your-horse-v2.2.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/QuDyXDNw/versions/ivr3dk75/call-your-horse-v2.2.4.jar"
+hash-format = "sha512"
+hash = "c1532b1af17e64ef5097fe3fbb563a47f13406e7403c6ba01e6402d938fcfcd36b125ebb5021d6c90eb68f851023339ca8962ff9ebd70604ee8dcd364b44da1a"
+
+[update]
+[update.modrinth]
+mod-id = "QuDyXDNw"
+version = "ivr3dk75"

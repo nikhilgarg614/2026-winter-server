@@ -1,0 +1,28 @@
+# Packwiz executable/build outputs
+packwiz.exe
+*.mrpack
+
+# Runtime/test junk
+*.log
+crash-reports/
+logs/
+saves/
+screenshots/
+
+# Local seed-testing/runtime state
+fancymenu_data/
+journeymap/
+ XaeroWaypoints/
+ XaeroWorldMap/
+
+# Generated Minecraft runtime files
+options.txt
+servers.dat
+usercache.json
+
+# Temporary/archive files
+*.tmp
+*.bak
+
+# Large working archives
+*.zip~

@@ -1,0 +1,13 @@
+name = "Tool Trims Mod"
+filename = "tooltrims-2.0.14+tt3.0.x+mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GqdixiwC/versions/YlcEZzrQ/tooltrims-2.0.14%2Btt3.0.x%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "1a8533627d1811e7ce1da3f2ac7cbfe384195369d9fbe242f989a8c73423bc58bfb5e25cfa8ecd6a534e3edad627793c2eff1482420206d6bb23c6ea5277f026"
+
+[update]
+[update.modrinth]
+mod-id = "GqdixiwC"
+version = "YlcEZzrQ"

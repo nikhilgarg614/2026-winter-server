@@ -1,0 +1,46 @@
+# Music.
+[music]
+	# Replace ALL of Minecraft's music with the Christmas Hearthlight soundtrack:
+	# the main menu plays its own lobby track; the Overworld, Nether, End, underwater, boss and credits
+	# music play our tracks. Music discs (jukebox) are never changed. Volume follows the Music slider.
+	# Default: true
+	replaceMusic = false
+
+# Sounds.
+[sounds]
+	# Hear the sleigh bells ring while a reindeer or Santa's sleigh flies. Only changes what you hear: ringing a Sleigh Bell by hand still plays.
+	# Default: true
+	flyingBells = true
+
+# Title screen.
+[titleScreen]
+	# Show "Merry Christmas!" (in the game's language) as the yellow splash text on the title screen.
+	# Default: true
+	christmasSplash = false
+
+# Unread mail indicator (v2).
+[mailHud]
+	# Show an envelope with the number of unread letters on screen.
+	# Default: true
+	enabled = true
+	# Screen corner for the envelope.
+	# Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	corner = "TOP_RIGHT"
+
+# Christmas look for the vanilla world (needs a resource reload, F3+T, to apply).
+[christmasLook]
+	# Repaint every vanilla mob for Christmas: Santa hats, knitted sweaters, striped stockings and a dusting of snow.
+	# Default: true
+	mobs = false
+	# Snow on top of grass blocks and on their sides.
+	# Default: true
+	grassBlocks = false
+	# Snow and tiny Christmas lights on leaves; vines become garlands with lights.
+	# Default: true
+	leaves = false
+	# Frost on the tips of grass and ferns.
+	# Default: true
+	frost = false
+	# Christmas versions of 19 flowers (poppies, tulips, dandelions, lilacs...). Turn off to keep the normal flowers.
+	# Default: true
+	flowers = false

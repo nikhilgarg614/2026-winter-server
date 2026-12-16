@@ -1,0 +1,13 @@
+name = "Better Climbing"
+filename = "better_climbing-fabric-7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZucWZEBV/versions/NCBkyhK1/better_climbing-fabric-7.jar"
+hash-format = "sha512"
+hash = "d4bccb1f8a1ea17edc545c799c7c661dafaee4fadb6ff13d9cae3bc097e0e2b938a020d72b86fd69303e76722e53bd373c3a8becddb73b5fd2a4a1ac5ae6dfb3"
+
+[update]
+[update.modrinth]
+mod-id = "ZucWZEBV"
+version = "NCBkyhK1"

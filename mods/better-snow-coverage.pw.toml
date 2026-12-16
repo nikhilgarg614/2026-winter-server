@@ -1,0 +1,13 @@
+name = "Better Snow Coverage"
+filename = "better-snow-coverage-0.4.2+mc26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hnruzXAw/versions/jUUjr5rX/better-snow-coverage-0.4.2%2Bmc26.2.jar"
+hash-format = "sha512"
+hash = "81a41e01e64394babf36113460e3e686c88aac20f8060bd486a7ffcec7d563abd6d68dc311a8cd8e67d723992904f1154d12bd66b396cebef54b4d049043810e"
+
+[update]
+[update.modrinth]
+mod-id = "hnruzXAw"
+version = "jUUjr5rX"

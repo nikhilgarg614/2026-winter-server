@@ -1,0 +1,13 @@
+name = "Dismount Entity"
+filename = "dismountentity-26.4.0-3.9.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/H7N61Wcl/versions/fpuo8moF/dismountentity-26.4.0-3.9.jar"
+hash-format = "sha512"
+hash = "632eddd30cdb3aeb8dd6fd771c4908c8f1a8d0f99959446cfa579ebd08c24e2c0a1fce00e97fcaa257379e865986008f445449e74e3379146ca8e429c8d40559"
+
+[update]
+[update.modrinth]
+mod-id = "H7N61Wcl"
+version = "fpuo8moF"

@@ -1,0 +1,13 @@
+name = "Advancements Reloaded (AdvancementInfo)"
+filename = "advancements_reloaded-0.16.0-fabric-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tLuRLqpa/versions/doi4usqB/advancements_reloaded-0.16.0-fabric-26.4.jar"
+hash-format = "sha512"
+hash = "f557ce8095be78327ec162caccbad6ccec0d2f59ce5aad53db0f14fd045c1bbafce2fc1930aa83f285e42ba836b725f0d9a77d1f21e673082c76aad02b151b8f"
+
+[update]
+[update.modrinth]
+mod-id = "tLuRLqpa"
+version = "doi4usqB"

@@ -1,0 +1,13 @@
+name = "Winter Server 2026"
+author = "Nikhil"
+version = "0.2.3"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "207b263831bf882b94bbaae7dfe4b616f06863c29d0ced1c117360316649ba0b"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"

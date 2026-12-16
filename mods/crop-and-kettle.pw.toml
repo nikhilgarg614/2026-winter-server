@@ -1,0 +1,13 @@
+name = "Crop & Kettle"
+filename = "crop-and-kettle-v1.4.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/hd2YH2vf/versions/ehjJQqhA/crop-and-kettle-v1.4.1.jar"
+hash-format = "sha512"
+hash = "07933852e13fc3da1a85f3a7affd41e20c6e9949a75dbacec46ce2d6262b7d154c8aaa16b9e3c92442b8bd373ed51466b59d81e8e1c0e06ff374ad77604ca07e"
+
+[update]
+[update.modrinth]
+mod-id = "hd2YH2vf"
+version = "ehjJQqhA"

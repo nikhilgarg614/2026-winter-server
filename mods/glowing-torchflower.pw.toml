@@ -1,0 +1,13 @@
+name = "Glowing Torchflower"
+filename = "glowing-torchflower-fabric-mc26.2-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1S4LxcvL/versions/q2mLZJDE/glowing-torchflower-fabric-mc26.2-1.4.2.jar"
+hash-format = "sha512"
+hash = "d1717f6a9147e905a83361206b4916dfa18e1bf82621e4b4e13f5613c685f5df521ab2238a3210593837beed755d80dcb7569c7ae78b5a8734d3857676d4c824"
+
+[update]
+[update.modrinth]
+mod-id = "1S4LxcvL"
+version = "q2mLZJDE"

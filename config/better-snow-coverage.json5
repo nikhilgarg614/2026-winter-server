@@ -1,0 +1,17 @@
+{
+	blocksList: [
+		"wildflowers",
+		"pink_petals",
+		"leaf_litter"
+	],
+	tagsList: [
+		"buttons",
+		"pressure_plates",
+		"rails",
+		"leaves"
+	],
+	listMode: "BLACK_LIST",
+	maxVerticalDistance: 2,
+	maxHorizontalDistance: 8,
+	checkerMode: "PREFER_SNOW"
+}

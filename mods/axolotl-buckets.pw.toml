@@ -1,0 +1,13 @@
+name = "Axolotl Buckets"
+filename = "axolotlbuckets-fabric-2.0.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6tlhZmC5/versions/g4JabmOW/axolotlbuckets-fabric-2.0.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "96a64c1660fa1e2709eabd7446a07f391450e323628937b24c63892a16dc2f48e98ca675d0f400a520b26dae9063e6bd738109f01d22de9b71cc421856260d30"
+
+[update]
+[update.modrinth]
+mod-id = "6tlhZmC5"
+version = "g4JabmOW"

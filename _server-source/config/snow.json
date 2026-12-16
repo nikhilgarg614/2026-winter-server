@@ -1,0 +1,9 @@
+{
+	"accumulation": true,
+	"generation": true,
+	"snowUnderTrees": true,
+	"gradualMelting": true,
+	"meltInWarmBiomes": true,
+	"shovelHarvesting": true,
+	"snowlogging": true
+}
