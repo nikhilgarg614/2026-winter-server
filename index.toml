@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CHANGELOG.md"
+hash = "59fac6636ea2420848f0fb884ce1978468cc8f28ffb2af1dde9f726d621bf116"
+
+[[files]]
 file = "config/better-snow-coverage.json5"
 hash = "4e27c56b913da161996e0d5ad365673caee9833602af2bfded195dc08a233b52"
 
