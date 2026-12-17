@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "6d3ada824e951c37129e5ab3116c3770b3e705cff746791f89bfdfc3ad87ec25"
+hash = "9697c37a3c2876fec740a08638dfddfbf09655c2fb51584c725cd664014b2f22"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -753,6 +753,10 @@ hash = "cceb75638316edd0d308e068ca3ceea0a93aae53b1920d5778480203084a00b2"
 metafile = true
 
 [[files]]
+file = "mods/travelbox-fabric-1.2.1+26.4.jar"
+hash = "47daa37f3a766f193332cdcfb031bc8ffa645384d67ed245ebc3227d6f015cfc"
+
+[[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "408322e8000fb7bc5fbbc23e70a43834602f4a94b8aebeb54898438f0c3fa279"
 metafile = true
@@ -821,6 +825,10 @@ hash = "0ccde777caf8b7dd745c660baa0094a25a875683e00ec4b9a946402acde42b1e"
 [[files]]
 file = "resourcepacks/Less Snow.zip"
 hash = "3fcb8cf91665a585800470da46469814f706b4cca2370f95d876684f264e1ac4"
+
+[[files]]
+file = "resourcepacks/Minimal Armour (Trimmable) V1.6.2.zip"
+hash = "396768770ddc0c0a8179707a19d0db5cdb45480f54e40b1b181fe69e900ef18b"
 
 [[files]]
 file = "resourcepacks/Os' Colorful Grasses (Mix).zip"
