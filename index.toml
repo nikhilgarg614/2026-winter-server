@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "39beca4c2f97244ffbb1b180271501eaa5d64346b201395fba4f043b9ff5506a"
+hash = "e82f4f683f36bdfccc6d924f8c3b525ff266390e353f6c75fd8628f7ef27fa97"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -233,6 +233,14 @@ file = "mods/ChristmasHearthlight-v3.1.0-Fabric-26.4-28day.jar"
 hash = "c6d78c0891e9a1b09d43dfd170f1b0147b1fc32a49f0d0a0a279f62e6e3f99b0"
 
 [[files]]
+file = "mods/NaturesCompass-26.4-2.5.1-fabric-port.3.jar"
+hash = "e1f76ad28d36998e794e07e25841f647a96050a8100839f81a7d037007ea9aa0"
+
+[[files]]
+file = "mods/Typewriter-Day-Counter-v1.2-MC26.4-fixed.jar"
+hash = "2308023034436fbdb941a7af4bddf362ca8fe0eef4d55a8a434068cf88681672"
+
+[[files]]
 file = "mods/advancements-reloaded.pw.toml"
 hash = "46a67c258a9ac5902797a9b8ddb6f76868f30e1fc19339c38433181c0555961a"
 metafile = true
@@ -306,6 +314,10 @@ metafile = true
 file = "mods/cape-provider.pw.toml"
 hash = "b035518349a988ad49bb4b739ee69cc2437162feb16bf37fb7d8d853a7008258"
 metafile = true
+
+[[files]]
+file = "mods/carryon-fabric-26.4-2.12.2+26.4-port.1.jar"
+hash = "e48ee14742fe1cf7cf15dc987cb52b6df943f5d11840ced6576fb69fe0e451e0"
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
@@ -757,6 +769,10 @@ hash = "84b93e9946c9fc7e32dbb3434b56c30542a13ae21eb44a11a67cd428080c78ab"
 metafile = true
 
 [[files]]
+file = "mods/simplehats-fabric-26.4-0.4.1-fabric-port.4.jar"
+hash = "43e110ac7117fb16c5aa092112917400d3b12b175ca9729a460cf52bfa383620"
+
+[[files]]
 file = "mods/snow.pw.toml"
 hash = "6a1610ad2ac22994f7a9d4dda7847ba3aeb3f3756dad68cdf43968724a08d9f7"
 metafile = true
@@ -779,6 +795,11 @@ metafile = true
 [[files]]
 file = "mods/starter-kit.pw.toml"
 hash = "84aa54897ab9ab707970cd1a23d7593dc22d28a00288ae3c247f538a8d8fa203"
+metafile = true
+
+[[files]]
+file = "mods/styled-nicknames.pw.toml"
+hash = "a73e3efaf50b6d37971f81735f0734e3b593c9faa6d30b58e078537336472008"
 metafile = true
 
 [[files]]
@@ -809,6 +830,11 @@ metafile = true
 [[files]]
 file = "mods/travelbox-fabric-1.2.1+26.4.jar"
 hash = "47daa37f3a766f193332cdcfb031bc8ffa645384d67ed245ebc3227d6f015cfc"
+
+[[files]]
+file = "mods/trinkets-updated.pw.toml"
+hash = "fbfa0a828a8e275a64368342c4ac1a567695538bbd53eb5e19353676ddb1a14c"
+metafile = true
 
 [[files]]
 file = "mods/universal-graves.pw.toml"

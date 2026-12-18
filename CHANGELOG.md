@@ -13,6 +13,24 @@
 
 ### Removed
 
+## [0.4.1]
+
+### Added
+- New typewriter day counter mod
+- custom ported Carry On to 26.4
+- custom ported Nature's Compass to 26.4
+- "Trinkets Updated" successfully added! (trinkets-4.3.1+26.4.jar)
+- custom updated simple hats mod 
+- "Styled Nicknames" successfully added! (styled-nicknames-1.15.0+26.4.jar)
+
+### Changed
+
+
+### Fixed
+
+
+### Removed
+
 
 ## [0.4.0]
 
@@ -26,11 +44,6 @@
 - Replaced the PvP request category with Cooking and added Animals as a seventh category.
 - Added weighted reward-package variety and support for exact loot-table-backed Crop & Kettle / Jake's Build Tools items.
 - Rebalanced Building, Exploration, Farming, Mining, Cooking, Animals, and Redstone gifts for the 30-day cooldown.
-
-- need to change: no shulker box
-- text still says santa only answers once
-- the letter contents should be vague
-- 16 bonemeal on farming sometimes?
 
 ### Changed
 - Dog Saddlebags now opens with Y; Tiered Backpacks remains B.

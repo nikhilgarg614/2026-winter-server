@@ -1,0 +1,13 @@
+name = "Styled Nicknames"
+filename = "styled-nicknames-1.15.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DOk6Gcdi/versions/Qj4eemaH/styled-nicknames-1.15.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "b5147d5b10d5db7f03bb1364f2f6a8ddde9637e578d81c18c0e0614ba3300731a0384d4cc1001457944e8f3e574e0dab01f608e240d6f825d09e54fc18c34573"
+
+[update]
+[update.modrinth]
+mod-id = "DOk6Gcdi"
+version = "Qj4eemaH"
