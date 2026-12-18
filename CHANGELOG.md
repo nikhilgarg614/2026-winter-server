@@ -13,6 +13,19 @@
 
 ### Removed
 
+## [1.0.0]
+
+### Added
+
+
+### Changed
+
+
+### Fixed
+
+
+### Removed
+ 
 ## [0.4.1]
 
 ### Added
@@ -22,6 +35,11 @@
 - "Trinkets Updated" successfully added! (trinkets-4.3.1+26.4.jar)
 - custom updated simple hats mod 
 - "Styled Nicknames" successfully added! (styled-nicknames-1.15.0+26.4.jar)
+- "Sleep" successfully added! (sleep-v4.5.2.jar)
+- "Respect My Trims" successfully added! (respectmytrims-1.5.0+mc26.4.jar)
+- "Image2Map" successfully added! (image2map-0.16.0+26.4.jar)
+- "A Very 1999 Christmas Music Discs" successfully added! (a-very-1999-christmas-music-discs-2.0.0.jar)
+- added christmas datapack for better tree
 
 ### Changed
 

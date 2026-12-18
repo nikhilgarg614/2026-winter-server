@@ -1,0 +1,13 @@
+name = "A Very 1999 Christmas Music Discs"
+filename = "a-very-1999-christmas-music-discs-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xDj6EAle/versions/gGmV4oXk/a-very-1999-christmas-music-discs-2.0.0.jar"
+hash-format = "sha512"
+hash = "706ec8be9f610a84fadd9ee118644c4685c85cc3bcefb387a82f99c58e2d10af6d724da07d90ea0d32e32b4209ae11ded8f3060571817d22582106083f267ec2"
+
+[update]
+[update.modrinth]
+mod-id = "xDj6EAle"
+version = "gGmV4oXk"

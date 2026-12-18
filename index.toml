@@ -2,7 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "e82f4f683f36bdfccc6d924f8c3b525ff266390e353f6c75fd8628f7ef27fa97"
+hash = "5e94d7fae4d99d35e21be82759c19c51e4237689287b2da6b12129a2553d85f3"
+
+[[files]]
+file = "config/BBEConfig.json"
+hash = "b117cd65d3b0ec73fe683769ac3cf33bab86c3c0b72674c57ddc28c4dd0f991e"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -22,11 +26,11 @@ hash = "47deb56b694a1ffe18ea4d72a1f9d34d26b9021938ce24d711fe77e3c1696c05"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "81c62649903784f00a07598db3722f3463b872cb794aefff18ad453af40b3366"
+hash = "f1b9793cd46172d236327f1f2d3a82d8cc964b1cd2d2f7bfa89923af7117f936"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "a47103d679f5eaba1543f090e679b305b22441bd83662c04926f11ad147f76d8"
+hash = "8994b2c7e32744bf087140e6586a52632ad16c9818894916f10a4b15bcba1109"
 
 [[files]]
 file = "config/defaultoptions/servers.dat"
@@ -241,6 +245,11 @@ file = "mods/Typewriter-Day-Counter-v1.2-MC26.4-fixed.jar"
 hash = "2308023034436fbdb941a7af4bddf362ca8fe0eef4d55a8a434068cf88681672"
 
 [[files]]
+file = "mods/a-very-1999-christmas-music-discs.pw.toml"
+hash = "8ad78eda4fdc67224e7eb9f20e42440e3e85c113359f1f369a48ab35a215aa00"
+metafile = true
+
+[[files]]
 file = "mods/advancements-reloaded.pw.toml"
 hash = "46a67c258a9ac5902797a9b8ddb6f76868f30e1fc19339c38433181c0555961a"
 metafile = true
@@ -248,6 +257,11 @@ metafile = true
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
 hash = "e6f1fcbdcbe4da5a0b73e93b40d6a7417e075090d20a377d70b290dde2193d78"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
 metafile = true
 
 [[files]]
@@ -569,8 +583,18 @@ hash = "29e4e543b9ab4b644c0004091387ec4c2ce79ed09fb88185f84cbcb1f4828b95"
 metafile = true
 
 [[files]]
+file = "mods/image2map.pw.toml"
+hash = "657f8aecda90a8470b4ca570e4049265a968b0a81cff91422ba4a6dd8af3c1d4"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "ce05f10d5bf2413c5745d353a1c81b4769f61b642b88ab647cc0b9e39930cb2b"
 metafile = true
 
 [[files]]
@@ -739,6 +763,11 @@ hash = "60a99b20e72e3adbf4f0981677ed7cb9b3f64ac0ee164c3c1655e121958dad20"
 metafile = true
 
 [[files]]
+file = "mods/respect-my-trims.pw.toml"
+hash = "5fa1452a62b7962f16d2fb9daac2d994e886a327d26068479089a904da95b86d"
+metafile = true
+
+[[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "cef4ed1b4759856dfda12309cc6246798613c304b569dd6d1271ae5ed84ab372"
 metafile = true
@@ -773,6 +802,11 @@ file = "mods/simplehats-fabric-26.4-0.4.1-fabric-port.4.jar"
 hash = "43e110ac7117fb16c5aa092112917400d3b12b175ca9729a460cf52bfa383620"
 
 [[files]]
+file = "mods/sleep.pw.toml"
+hash = "cb0db33841784f5bebdfd890db70e74ef80a0248ce7e0ce61e17eba35b886809"
+metafile = true
+
+[[files]]
 file = "mods/snow.pw.toml"
 hash = "6a1610ad2ac22994f7a9d4dda7847ba3aeb3f3756dad68cdf43968724a08d9f7"
 metafile = true
@@ -799,7 +833,7 @@ metafile = true
 
 [[files]]
 file = "mods/styled-nicknames.pw.toml"
-hash = "a73e3efaf50b6d37971f81735f0734e3b593c9faa6d30b58e078537336472008"
+hash = "c5ae401446d15a6fefdad5ab0050f1f92e5e0888ecd9a3f120f97066a3317991"
 metafile = true
 
 [[files]]

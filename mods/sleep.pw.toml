@@ -1,0 +1,13 @@
+name = "Sleep"
+filename = "sleep-v4.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WTzuSu8P/versions/vYxwu1CD/sleep-v4.5.2.jar"
+hash-format = "sha512"
+hash = "675ed787c4f839fe42f10b1a4b34aec80e92ea6e80b16bf73e45c1204453f019a54583273e078a18c1f4d1c51436c8985283ee159f6982085b0fe154c48e23dc"
+
+[update]
+[update.modrinth]
+mod-id = "WTzuSu8P"
+version = "vYxwu1CD"

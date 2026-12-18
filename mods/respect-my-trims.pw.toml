@@ -1,0 +1,13 @@
+name = "Respect My Trims"
+filename = "respectmytrims-1.5.0+mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/beDOFui2/versions/edFjsoAT/respectmytrims-1.5.0%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "dd645d0edc61cc702ad95d0fe8c740c59707bc6d0ac129c6b76f80eaa221a1d0a24d02b7f40b0aad78993f4671c151743ff5c6c4da81b0f325d217cbd3d6d49d"
+
+[update]
+[update.modrinth]
+mod-id = "beDOFui2"
+version = "edFjsoAT"
