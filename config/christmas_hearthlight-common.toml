@@ -15,10 +15,10 @@
 	treatRecipes = true
 	# Recipes that turn iron/diamond armour into the Santa outfit.
 	# Default: true
-	santaOutfitRecipes = true
+	santaOutfitRecipes = false
 	# Recipes that turn iron/diamond armour into the Elf outfit.
 	# Default: true
-	elfOutfitRecipes = true
+	elfOutfitRecipes = false
 	# Christmas Stockings can fill up with a small gift after sunrise.
 	# Default: true
 	stockingGifts = true

@@ -1,0 +1,225 @@
+# Christmas Mailbox lighting.
+[mailboxLights]
+	# Mailboxes emit light at all. False removes all light cost.
+	# Default: true
+	emitLight = true
+	# Pulse between low and high light. False keeps the high level.
+	# Default: true
+	pulseEnabled = true
+	# Full on/off cycle length in ticks (20 ticks = 1 second).
+	# Range: 10 ~ 400, default: 40
+	pulsePeriodTicks = 40
+	# Bright level, or the constant level when pulsing is off.
+	# Range: 0 ~ 15, default: 6
+	highLightLevel = 6
+	# Dim level during the pulse. Values above highLightLevel are treated as highLightLevel.
+	# Range: 0 ~ 15, default: 2
+	lowLightLevel = 2
+	# Global budget of mailbox light changes per server tick.
+	# Range: 1 ~ 64, default: 8
+	maxPulseChangesPerTick = 8
+	# Only pulse when a living player is within this many blocks.
+	# Range: 8 ~ 128, default: 48
+	pulsePlayerRange = 48
+
+# Letters.
+[letters]
+	# Maximum characters in a letter body.
+	# Range: 50 ~ 2000, default: 500
+	maxLength = 500
+	# Minimum ticks between two sealed letters from the same player (anti-spam).
+	# Range: 0 ~ 200, default: 20
+	sealCooldownTicks = 20
+
+# Mail between players.
+[mail]
+	# Maximum items waiting in one player's inbox. Sending to a full inbox is refused.
+	# Range: 10 ~ 5000, default: 200
+	maxInbox = 200
+	# Tell an online recipient in chat that new mail arrived.
+	# Default: true
+	notifyRecipients = true
+	# How many players the recipient list shows (most recently seen first).
+	# Range: 50 ~ 20000, default: 2000
+	recipientListLimit = 2000
+
+# Santa Claus.
+[santa]
+	# Accept letters to Santa. Already accepted letters are still answered.
+	# Default: true
+	enabled = true
+	# Tell an online player in chat when Santa's reply arrives.
+	# Default: true
+	notifyOnReply = true
+
+# Christmas outfits.
+[outfits]
+	# A full Santa outfit (4 pieces, iron or diamond, mixed is fine) gives Resistance I and
+	# Regeneration I while worn. The +12.5% speed per piece always applies.
+	# Default: true
+	santaSetEffects = false
+
+# Decorations.
+[decorations]
+	# Chance that an empty Christmas Stocking fills up with a small gift once per in-game
+	# day, after sunrise (0 = never, 1 = every day). Right-click a full stocking to take the gift.
+	# The gifts come from the loot table christmas_hearthlight:gameplay/stocking_gift (data pack).
+	# Range: 0.0 ~ 1.0, default: 0.1
+	stockingGiftChance = 0.1
+
+# Winter weather (Overworld).
+[weather]
+	# Snow falls wherever rain would fall. Dry biomes (desert, savanna, badlands) stay dry.
+	# Default: true
+	snowInsteadOfRain = true
+	# Let the mod schedule frequent short snowfalls within the budget below.
+	# False leaves weather timing to vanilla (the budget still caps it).
+	# Default: true
+	frequentSnow = true
+	# Maximum precipitation ticks inside the rolling window. 24000 = one Minecraft day.
+	# Range: 0 ~ 72000, default: 24000
+	budgetTicks = 24000
+	# Rolling window length in ticks. 72000 = three Minecraft days.
+	# Range: 24000 ~ 240000, default: 72000
+	windowTicks = 72000
+	# Shortest snowfall.
+	# Range: 600 ~ 24000, default: 3000
+	minSnowTicks = 3000
+	# Longest snowfall.
+	# Range: 600 ~ 24000, default: 9000
+	maxSnowTicks = 9000
+	# Shortest clear spell between snowfalls.
+	# Range: 600 ~ 48000, default: 4000
+	minClearTicks = 4000
+	# Longest clear spell between snowfalls.
+	# Range: 600 ~ 72000, default: 14000
+	maxClearTicks = 14000
+
+# World generation.
+[worldgen]
+	# Place exactly one Christmas Mailbox in every newly generated vanilla village.
+	# Villages that already exist are never changed.
+	# Default: true
+	villageMailboxes = true
+
+# Mail housekeeping (v2).
+[mailExpiry]
+	# Uncollected mail older than this many real days goes back to its sender (0 = never).
+	# Mail from Santa and from the Secret Santa never expires.
+	# Range: 0 ~ 365, default: 0
+	inboxExpiryDays = 0
+
+# When a player may write to Santa again (v2).
+[santaReset]
+	# NEVER: one reply per player per world, as in 1.0.
+	# EVERY_N_DAYS: a player may write again N in-game days after Santa's reply arrived.
+	# Allowed Values: NEVER, EVERY_N_DAYS
+	mode = "EVERY_N_DAYS"
+	# N for EVERY_N_DAYS.
+	# Range: 1 ~ 100000, default: 30
+	days = 30
+
+# Santa's Nice & Naughty List (v2).
+# Players gain or lose points; a score below the threshold gets the naughty reply.
+[niceList]
+	# Track the list at all. False = everyone is on the nice list.
+	# Default: true
+	enabled = false
+	# Scores strictly below this are naughty.
+	# Range: -1000 ~ 1000, default: -10
+	naughtyThreshold = -10
+	# Maximum positive points per player per in-game day (anti farming).
+	# Range: 0 ~ 1000, default: 20
+	dailyNiceCap = 20
+	# Range: -100 ~ 100, default: 1
+	pointsBreedAnimal = 1
+	# Range: -100 ~ 100, default: 3
+	pointsTameAnimal = 3
+	# Range: -100 ~ 100, default: 1
+	pointsVillagerTrade = 1
+	# Range: -100 ~ 100, default: 2
+	pointsSendLetter = 2
+	# Range: -100 ~ 100, default: 3
+	pointsSendGift = 3
+	# Range: -100 ~ 100, default: 10
+	pointsElfQuest = 10
+	# Range: -100 ~ 100, default: -15
+	pointsKillVillager = -15
+	# Range: -100 ~ 100, default: -10
+	pointsKillGolem = -10
+	# Range: -100 ~ 100, default: -20
+	pointsKillTamedPet = -20
+
+# Secret Santa gift exchange (v2).
+[secretSanta]
+	# Draw automatically this many in-game days after sign-ups open (0 = only by command).
+	# Range: 0 ~ 1000, default: 0
+	autoDrawDays = 0
+	# Minimum participants for a draw.
+	# Range: 2 ~ 1000, default: 3
+	minPlayers = 3
+
+# Decorated Christmas trees (v2).
+[trees]
+	# Chance per in-game day that a tree with a star gets presents under it after sunrise.
+	# Range: 0.0 ~ 1.0, default: 0.15
+	giftChance = 0.15
+
+# Santa's sleigh flying over the world at night (v2).
+[sleigh]
+	# Default: true
+	enabled = false
+	# Chance per night that the sleigh flies.
+	# Range: 0.0 ~ 1.0, default: 0.12
+	nightChance = 0.12
+	# Minimum in-game days between two flights.
+	# Range: 0 ~ 1000, default: 3
+	minDaysBetween = 3
+	# The sleigh visits starred trees this close to an online player.
+	# Range: 16 ~ 512, default: 96
+	treeRange = 96
+
+# Winter fun (v2).
+[winterFun]
+	# Damage of a Packed Snowball (2 = one heart).
+	# Range: 0.0 ~ 20.0, default: 2.0
+	packedSnowballDamage = 2.0
+	# Snowballs and Packed Snowballs can hurt players.
+	# Default: true
+	snowballPvp = true
+	# Start a snowball war on its own (every player for themselves) when enough players are online.
+	# Default: true
+	autoSnowballWar = false
+	# Minutes between two automatic snowball wars.
+	# Range: 1 ~ 1440, default: 20
+	snowballWarIntervalMinutes = 20
+	# Minutes an automatic snowball war lasts (also the default for /xmas snowballwar).
+	# Range: 1 ~ 60, default: 5
+	snowballWarMinutes = 5
+	# Players needed online for a snowball war.
+	# Range: 2 ~ 100, default: 2
+	snowballWarMinPlayers = 2
+	# Packed Snowballs every player gets when a war starts (0 = none).
+	# Range: 0 ~ 64, default: 16
+	snowballWarKit = 16
+	# Only players who joined with /xmas snowballwar join take part (false = every online player).
+	# Default: true
+	snowballWarOptIn = true
+	# Extra speed on ice with Ice Skates (0.6 = +60%).
+	# Range: 0.0 ~ 3.0, default: 0.6
+	skateSpeedBonus = 0.6
+	# Players this close to someone eating the Christmas Feast share its blessing.
+	# Range: 0.0 ~ 64.0, default: 8.0
+	feastShareRadius = 8.0
+	# Reindeer can fly when the rider carries a Sleigh Bell.
+	# Default: true
+	reindeerFlight = true
+
+# Snow cover (v2).
+[snowCover]
+	# Snow layers also build up in temperate biomes while it snows.
+	# Default: false
+	accumulateEverywhere = false
+	# Highest layer count reached in temperate biomes.
+	# Range: 1 ~ 8, default: 2
+	maxLayers = 2

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "9697c37a3c2876fec740a08638dfddfbf09655c2fb51584c725cd664014b2f22"
+hash = "39beca4c2f97244ffbb1b180271501eaa5d64346b201395fba4f043b9ff5506a"
 
 [[files]]
 file = "config/better-snow-coverage.json5"
@@ -14,15 +14,15 @@ hash = "d31f4687470a8f72af9c519a3f168e29f38e5b5450808ba2bb7f344dd53fede5"
 
 [[files]]
 file = "config/christmas_hearthlight-client.toml"
-hash = "7166ce452b2c4e8c775efc957f16eaa046760c25eef5b84fddbc09b24d4179c4"
+hash = "5749fa801f8e6a3df6eee5b536895bfc431a0301f141cac763909b62029ec216"
 
 [[files]]
 file = "config/christmas_hearthlight-common.toml"
-hash = "9a01e9c0d445a8a1b27d1a61f437c8f95a614b51d54cfca9f35b23fe76fcad9e"
+hash = "47deb56b694a1ffe18ea4d72a1f9d34d26b9021938ce24d711fe77e3c1696c05"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "e89cc8bd4d86d0c704a8f71f0570270b8455340ce23ef8a8b87067aa4f9a56d0"
+hash = "81c62649903784f00a07598db3722f3463b872cb794aefff18ad453af40b3366"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -105,12 +105,40 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "ac66af2bf840a4b255bb357c00fe36876fed248c466ee286b5275adcac843560"
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "ad90d8694e09e0e22818bb5c8b9b8c7a8c6869a5324a624797d7ef38747af930"
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "8532632f287e52d7263e3f07a546335a7501fc0e19fa4c742436e568887b3a28"
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "a9fd005cba365b337d2db215326756fc7df8ac9bfc5a5b23aedd957bd7740d67"
+
+[[files]]
 file = "config/journeymap-server.json"
 hash = "2b77ff82093eb3698b79b2b953806855d1880d414544a8158f41b028d8e293ca"
 
 [[files]]
 file = "config/snow.json"
-hash = "aae6b8477afc06320c321f892d0dd705fceaa70420684b12877bd16066dd11fa"
+hash = "e85aa41534c57d685a02bf55c9d7c49ebb3f291f1cc4bfc7662626540ef15d08"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -167,6 +195,42 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 [[files]]
 file = "fancymenu_data/last_world.fmdata"
 hash = "21b9907f842fec38df4b19c8e3de5e27887512ca30f022b9f0f0849dde0542c3"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.core.config"
+hash = "260e4bda09f94907b167db7f63a509d986683af04f6c7f6be00c9e52ec38b968"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.fullmap.config"
+hash = "ef0f8a0cf3f85fa0cd31d724ed5f7715b499ed5f7e0dcd6a45c3739f3ea29b86"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap.config"
+hash = "267719eddad0578b631f91b6ba7a79a512b4eb7221f75e1dcf1b08eb4135b797"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap2.config"
+hash = "1523bc1f527a46069ce07253c19cff38e33e748ed78b987224007115e3006d63"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.rendering.config"
+hash = "5b146ac5db257a924241d908a7fc06ddc5a98dfb18e00ece6c9c617fc5fd0bc3"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.topo.config"
+hash = "4932d141455a3ef1722408359be71bc31ffe18c237cd709d72051222a793eeac"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.waypoint.config"
+hash = "a9ca069dcbddcb2a1dfe41fcc4f78166730595b7055cdd8c3a4b5bc6e5b9590d"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.webmap.config"
+hash = "49e04c45c05417776aeec6ec63a0e8a753838d8d721ce690197c183b6145302c"
+
+[[files]]
+file = "mods/ChristmasHearthlight-v3.1.0-Fabric-26.4-28day.jar"
+hash = "c6d78c0891e9a1b09d43dfd170f1b0147b1fc32a49f0d0a0a279f62e6e3f99b0"
 
 [[files]]
 file = "mods/advancements-reloaded.pw.toml"
@@ -246,11 +310,6 @@ metafile = true
 [[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "0be21258836c8fc4c9f357d1bcf3c5d8e2e4783be185f9d33c7519a082b53256"
-metafile = true
-
-[[files]]
-file = "mods/christmas-hearthlight.pw.toml"
-hash = "43ff57cbb32d53f84ea6a69ed178fe05726a77c939a344cc1ce5b3a3580e63e7"
 metafile = true
 
 [[files]]
@@ -371,11 +430,6 @@ metafile = true
 [[files]]
 file = "mods/easy-magic.pw.toml"
 hash = "79e130565b45daa582da1ecd72f92cbc8bf80019381fd7439db805a44b4e8e38"
-metafile = true
-
-[[files]]
-file = "mods/ebe-reloaded.pw.toml"
-hash = "487ecdbad69310d1ea947d2180fdfffcc0c4b00e16f1484c2bbbfef0e1d525d7"
 metafile = true
 
 [[files]]
@@ -543,11 +597,6 @@ hash = "1d6675227a0fe2eafef45a8efa76607b71db589f662001ad8c3d43e727be213a"
 metafile = true
 
 [[files]]
-file = "mods/lambdabettergrass.pw.toml"
-hash = "a6325c6886d960f20628aee945b6d22c75064e2d9a5aa1aff5067aa3fa9341f1"
-metafile = true
-
-[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "12efe9ec8ecd0601fa9cf75c05a990e66f670018f4bb01c13d85495ade2d179e"
 metafile = true
@@ -603,6 +652,11 @@ hash = "028d7cf4a3134d5b3a6c54b100f74a6c1e8a473248a49f276e23dfd5fd794150"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfiggui.pw.toml"
+hash = "4f0578062017b673a9b21bd043e2f1bcef7dad6ee9c01f52ec119577a845f30f"
+metafile = true
+
+[[files]]
 file = "mods/modernfix-mvus.pw.toml"
 hash = "c3461c1b99eed6c6d6bb5bcf6b51a5e571e588b16890b9d49dd27504b3644b7e"
 metafile = true
@@ -628,8 +682,8 @@ hash = "e7392bff3417be36569cb4d486b8e362273c6323f55d6194122ccf55c6b9c0d3"
 metafile = true
 
 [[files]]
-file = "mods/no-crop-trample.pw.toml"
-hash = "aebc9eb4e55e807d1ad0de24a9b164229e984eda0d7593c179b76f0a1344163d"
+file = "mods/nocroptrample.pw.toml"
+hash = "0bada86ad00fc478e6f485c0acc6ee44f53997a368d7c7aa10aa9133654828cc"
 metafile = true
 
 [[files]]
@@ -787,6 +841,14 @@ hash = "ede307e1149c9416a4185c79e79a6686e3583294144bdc8c6d90cb445ed07f93"
 metafile = true
 
 [[files]]
+file = "resourcepacks/#U00a73Fresh #U00a7bFlower Pots Rotated.zip"
+hash = "b0dbe68866edd816239aea41fa4489ee733ad3e92b3eba06f95bc6b8c0ddd20a"
+
+[[files]]
+file = "resourcepacks/#U00a73Fresh #U00a7bFlower Pots(2).zip"
+hash = "ec3a1bafdeb0e1ee680cc278ef488b667358f32b88600d2fa59fb256c36394c5"
+
+[[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
 hash = "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90"
 
@@ -873,14 +935,6 @@ hash = "8e1f93a9070c4333ff4295b508e6d01b21f89c7c7754b34a8e218a336804ca62"
 [[files]]
 file = "resourcepacks/mc_paint_v1.11.0_resource_pack.zip"
 hash = "782208d74e6ef28f38156884d6bebd05e98a9566f2bc0e54e7c2fab2cc3102dd"
-
-[[files]]
-file = "resourcepacks/§3Fresh §bFlower Pots Rotated.zip"
-hash = "b0dbe68866edd816239aea41fa4489ee733ad3e92b3eba06f95bc6b8c0ddd20a"
-
-[[files]]
-file = "resourcepacks/§3Fresh §bFlower Pots(2).zip"
-hash = "ec3a1bafdeb0e1ee680cc278ef488b667358f32b88600d2fa59fb256c36394c5"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip"

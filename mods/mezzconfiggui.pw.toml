@@ -1,0 +1,13 @@
+name = "MezzConfigGUI"
+filename = "mezz_config_gui-26.4-fabric-mc26.4-0.6.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOHUKqOz/versions/qy2xt7zV/mezz_config_gui-26.4-fabric-mc26.4-0.6.6.jar"
+hash-format = "sha512"
+hash = "3bfb9f56f028aadc37972a26ba570fe85479ae17d162264ec2eb517e6fc4ccf842f7dda6918b57ba7271500c1250a5adafd733cd54523bee62fc7dca97d28889"
+
+[update]
+[update.modrinth]
+mod-id = "BOHUKqOz"
+version = "qy2xt7zV"

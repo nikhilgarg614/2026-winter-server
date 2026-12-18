@@ -2,7 +2,7 @@
 	"accumulation": true,
 	"generation": true,
 	"snowUnderTrees": true,
-	"gradualMelting": true,
+	"gradualMelting": false,
 	"meltInWarmBiomes": true,
 	"shovelHarvesting": true,
 	"snowlogging": true

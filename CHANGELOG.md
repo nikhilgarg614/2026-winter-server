@@ -3,16 +3,52 @@
 ## [Unreleased]
 
 ### Added
-- 
+
 
 ### Changed
-- 
+
 
 ### Fixed
-- 
+
 
 ### Removed
-- 
+
+
+## [0.4.0]
+
+### Added
+- "MezzConfigGUI" successfully added! (mezz_config_gui-26.4-fabric-mc26.4-0.6.6.jar) to be able to config JEI
+- Ship JourneyMap client defaults with a circular minimap and real system clock.
+- Added a server datapack that replaces Hearthlight's overpowered Santa reward bundles with modest early/mid-game gifts.
+
+### Hearthlight Santa reward extension
+- Patched Christmas Hearthlight 3.1.0 for seven Santa activities: Mining, Cooking, Building, Exploration, Redstone, Farming, and Animals & Husbandry.
+- Replaced the PvP request category with Cooking and added Animals as a seventh category.
+- Added weighted reward-package variety and support for exact loot-table-backed Crop & Kettle / Jake's Build Tools items.
+- Rebalanced Building, Exploration, Farming, Mining, Cooking, Animals, and Redstone gifts for the 30-day cooldown.
+
+- need to change: no shulker box
+- text still says santa only answers once
+- the letter contents should be vague
+- 16 bonemeal on farming sometimes?
+
+### Changed
+- Dog Saddlebags now opens with Y; Tiered Backpacks remains B.
+- JEI recipe/uses controls restored: R/U and left/right-click in the JEI ingredient list.
+- JourneyMap no longer shows death waypoints on map by default, and no longer renders all waypoints by default (to hide death waypoints, players should manually toggle regular waypoints if they desire).
+- changed no crop trample to a different mod to try and fix it. Added a custom config for it
+
+
+
+### Fixed
+- Disabled Snow's gradual melting so snow remains in the deliberately winterized vanilla biomes. Warm-biome melting remains enabled as a safeguard.
+- Restored curated Hearthlight settings: Hearthlight weather on, Nice List off, sleigh off, automatic snowball wars off, Santa mail and village mailboxes retained.
+- Restored Hearthlight frosty grass client visual.
+
+### Removed
+- removed enhanced block entities it was throwing errors. Incompatible with Peek
+- bye bye lambda better grass, crashing the game and is already integrated in Better grassify
+- Removed the obsolete TravelBoxShulkers datapack now that the custom Travel Box mod replaces it. 
 
 ## [0.3.4]
 

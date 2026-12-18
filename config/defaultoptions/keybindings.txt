@@ -87,10 +87,10 @@ key_key.jei.previousPage:key.keyboard.unknown:
 key_key.jei.nextPage:key.keyboard.unknown:
 key_key.jei.toggleBookmarkOverlay:key.keyboard.unknown:
 key_key.jei.bookmark:key.keyboard.unknown:
-key_key.jei.showRecipe:key.keyboard.unknown:
-key_key.jei.showRecipe2:key.keyboard.unknown:
-key_key.jei.showUses:key.keyboard.unknown:
-key_key.jei.showUses2:key.keyboard.unknown:
+key_key.jei.showRecipe:key.keyboard.r:
+key_key.jei.showRecipe2:key.mouse.left:
+key_key.jei.showUses:key.keyboard.u:
+key_key.jei.showUses2:key.mouse.right:
 key_key.jei.transferRecipeBookmark:key.keyboard.unknown:
 key_key.jei.maxTransferRecipeBookmark:key.keyboard.unknown:
 key_key.jei.transferRecipeGui:key.keyboard.unknown:
@@ -164,3 +164,10 @@ key_iris.keybind.toggleShaders:key.keyboard.k:
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown:
 key_iris.keybind.wireframe:key.keyboard.unknown:
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown:
+key_key.dogsaddlebag.open_saddlebag:key.keyboard.y:
+key_key.tiered_backpacks.open_backpack:key.keyboard.b:
+key_key.bettersearch.open_config:key.keyboard.unknown:
+key_key.detailab.open_config:key.keyboard.unknown:
+key_key.female_gender_mod.gender_menu:key.keyboard.h:
+key_key.female_gender_mod.toggle:key.keyboard.unknown:
+key_key.trade_cycling.cycle_trades:key.keyboard.c:

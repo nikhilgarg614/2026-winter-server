@@ -1,0 +1,9 @@
+Winter Server 2026 server-side changes
+
+1. Delete worldt/datapacks/TravelBoxShulkers-v1.0-26.4-edited.zip from the existing Godlike server.
+2. Upload Hearthlight-Balanced-Santa-Rewards-26.4.zip into the active world datapacks folder.
+3. If the Santa reward override does not take effect, run:
+   /datapack enable "file/Hearthlight-Balanced-Santa-Rewards-26.4.zip" last
+4. Replace config/snow.json and config/christmas_hearthlight-common.toml.
+5. Replace the active world's serverconfig/christmas_hearthlight-server.toml.
+6. Restart the server.

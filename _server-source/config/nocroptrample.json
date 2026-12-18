@@ -1,0 +1,7 @@
+{
+  "preventEmptyTrampling": true,
+  "preventPlayerTrampling": true,
+  "preventMobTrampling": false,
+  "minFeatherFallingLevel": 0,
+  "maxSafeFallDistance": 0
+}
